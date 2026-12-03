@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MurALL · Laboratório de layouts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Kalam:wght@300;400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/original.css">
+  <link rel="stylesheet" href="css/notion.css">
+  <link rel="stylesheet" href="css/reiter.css">
+  <link rel="stylesheet" href="css/creative.css">
+</head>
+<body>
+  <header id="lab" aria-label="Seletor de designs"></header>
+
+  <main id="stage">
+    <!-- Mural de fundo (mock estático, só ambientação) -->
+    <div class="board" aria-hidden="true">
+      <div class="board-top">
+        <div class="board-logo">Mur<span>ALL</span></div>
+        <div class="board-cta">+ Nova anotação</div>
+      </div>
+      <nav class="board-tabs"><span class="is-on">Mural</span><span>Kanban</span><span>Flashcards</span></nav>
+      <div class="board-panel">
+        <div class="board-folders"><span class="is-on">Trabalho 33</span><span>Japonês 21</span><span>Pessoal 8</span></div>
+        <div class="board-search">Procurar em Desenvolvimento…</div>
+        <div class="board-group">Novembro de 2026</div>
+        <div class="board-notes">
+          <div class="bn" style="--c:#cbd9e7"><b>Integração do dashboard com o OpenSpec</b><small>Criada 11 de nov</small></div>
+          <div class="bn" style="--c:#f6d54a"><b>Procedimentos de Deploy</b><small>Criada 30 de out</small></div>
+          <div class="bn" style="--c:#f4c3cf"><b>Conversa 41</b><small>06 dez</small></div>
+          <div class="bn" style="--c:#dcc7ae"><b>Passos para criar tarefas</b><small>11 nov</small></div>
+          <div class="bn" style="--c:#9fd69a"><b>Notas customizáveis!</b><small>11 nov</small></div>
+        </div>
+      </div>
+    </div>
+    <div id="modal-host"></div>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/blocks.js"></script>
+  <script src="js/parts.js"></script>
+  <script src="js/designs/original.js"></script>
+  <script src="js/designs/standard.js"></script>
+  <script src="js/designs/reiter.js"></script>
+  <script src="js/designs/creative.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
